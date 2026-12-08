@@ -61,7 +61,6 @@ EXCEPTION
       -- Handling for unknown errors
 END;
 ```
-
 ### **Question 1: Simple Cursor with Exception Handling**
 
 **Write a PL/SQL program using a simple cursor to fetch employee names and designations from the `employees` table. Implement exception handling for the following cases:**
@@ -290,3 +289,4 @@ The program should update employee salaries and display a message, or it should 
 
 ## RESULT
 Thus, the program successfully executed and displayed employee details using a cursor. 
+
